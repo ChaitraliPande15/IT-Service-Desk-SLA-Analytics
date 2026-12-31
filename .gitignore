@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Power BI temporary files
+*.pbix.tmp
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# SQL Server backup files
+*.bak
+*.mdf
+*.ldf
+
+# Raw data - review before publishing
+data/raw/*
