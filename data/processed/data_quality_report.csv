@@ -1,0 +1,16 @@
+Validation_Check,Issue_Count,Status
+Unexpected Record Count,0,PASS
+Unexpected Column Count,0,PASS
+Duplicate Records,0,PASS
+Duplicate Ticket IDs,0,PASS
+Missing Ticket IDs,0,PASS
+Missing Created Dates,0,PASS
+Invalid Response Dates,0,PASS
+Invalid Resolution Dates,0,PASS
+Invalid Date Sequence,0,PASS
+Negative Response Times,0,PASS
+Negative Resolution Times,0,PASS
+Invalid SLA Targets,0,PASS
+Invalid CSAT Scores,0,PASS
+SLA Flag Inconsistencies,0,PASS
+Resolution Flag Inconsistencies,0,PASS
